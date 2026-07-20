@@ -49,7 +49,7 @@ banking-api/
 ### Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/banking-api.git
+git clone https://github.com/oseni-tomiwa/banking-api.git
 cd banking-api
 ```
 
@@ -182,4 +182,4 @@ This project is licensed under the MIT License.
 
 Your Name
 
-GitHub: https://github.com/yourusername
+GitHub: https://github.com/oseni-tomiwa
